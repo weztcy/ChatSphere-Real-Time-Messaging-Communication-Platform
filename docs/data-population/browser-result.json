@@ -1,0 +1,441 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "frontend/playwright.config.js",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\playwright.config.js",
+    "rootDir": "C:/Users/Dimas/Documents/Project Website/ChatSphere - Real-Time Messaging & Communication Platform/frontend/test",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Dimas/Documents/Project Website/ChatSphere - Real-Time Messaging & Communication Platform/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/Dimas/Documents/Project Website/ChatSphere - Real-Time Messaging & Communication Platform/frontend/test",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\test",
+        "snapshotDir": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\test",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5183",
+          "browserName": "chromium",
+          "channel": "msedge",
+          "headless": true,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "bulk-data.spec.js",
+      "file": "bulk-data.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "bulk API: all rooms, files, history pagination, contacts, search, notifications and access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 18411,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:57:35.605Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "bulk-api-summary",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1c2VyIjogImFyZ2EubWFoZW5kcmFAbnVzYWxva2EuZXhhbXBsZSIsCiAgInJvb21Db3VudCI6IDEyOSwKICAicm9vbUxvYWRNcyI6IDIwODEsCiAgImhpc3RvcnlNZXNzYWdlcyI6IDYxLAogICJkb3dubG9hZGVkRmlsZXMiOiAxOTIsCiAgImNvbnRhY3RzIjogOTQKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-919a1bceae574bcadaff",
+          "file": "bulk-data.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "populated desktop: filters, chat, attachments, search, contacts, settings, sessions and notifications",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17198,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:57:54.349Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-54068ce6d839979b1b52",
+          "file": "bulk-data.spec.js",
+          "line": 118,
+          "column": 1
+        },
+        {
+          "title": "moderation loads all report pages, every status, evidence and populated audit",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5809,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:58:11.570Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-0ec82c33ac4d9c2112e0",
+          "file": "bulk-data.spec.js",
+          "line": 186,
+          "column": 1
+        },
+        {
+          "title": "populated mobile: conversations, group history, contacts and layout remain usable",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6688,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:58:17.413Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-6705708e1c071fbbd3e5",
+          "file": "bulk-data.spec.js",
+          "line": 231,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "moderation.spec.js",
+      "file": "moderation.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "report evidence, moderator action and notification are connected end-to-end",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6756,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:58:24.153Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "e9919751db06e06847bf-ca6a1f4e458d1a814916",
+          "file": "moderation.spec.js",
+          "line": 3,
+          "column": 1
+        }
+      ]
+    },
+    {
+      "title": "workflows.spec.js",
+      "file": "workflows.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "UI registration, profile persistence, privacy, sessions, logout and login",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:58:30.954Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "500e814c046e2132c6e8-dec2ac4144f7c1656ffc",
+          "file": "workflows.spec.js",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "two browsers exchange real messages, typing, receipts, attachment, search and reconnect",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 23150,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:58:35.080Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "500e814c046e2132c6e8-385e711c45186becd58a",
+          "file": "workflows.spec.js",
+          "line": 66,
+          "column": 1
+        },
+        {
+          "title": "friend request UI, group creation, administration, mute and archive",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5665,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:58:58.254Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "500e814c046e2132c6e8-cb081a50a4b94036bcb3",
+          "file": "workflows.spec.js",
+          "line": 148,
+          "column": 1
+        },
+        {
+          "title": "mobile layout remains usable without horizontal overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 45000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2184,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T08:59:03.944Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "500e814c046e2132c6e8-5068504f6d0157aa20b9",
+          "file": "workflows.spec.js",
+          "line": 184,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-22T08:57:34.772Z",
+    "duration": 92189.373,
+    "expected": 9,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

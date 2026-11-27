@@ -1,0 +1,23 @@
+{
+  "name": "chatsphere",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "node node_modules/concurrently/dist/bin/concurrently.js -k -n api,web \"npm run dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w frontend",
+    "test": "npm run test -w backend",
+    "test:e2e": "npm run test:e2e -w frontend",
+    "seed": "npm run seed -w backend",
+    "seed:bulk": "npm run seed:bulk -w backend",
+    "verify:bulk": "npm run verify:bulk -w backend",
+    "check": "npm run check -w backend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "prettier": "^3.9.10"
+  }
+}

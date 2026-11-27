@@ -1,0 +1,224 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "frontend/playwright.config.js",
+      "bulk-data.spec.js",
+      "--grep",
+      "bulk API|populated desktop|public forms",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\playwright.config.js",
+    "rootDir": "C:/Users/Dimas/Documents/Project Website/ChatSphere - Real-Time Messaging & Communication Platform/frontend/test",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/Dimas/Documents/Project Website/ChatSphere - Real-Time Messaging & Communication Platform/frontend/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/Dimas/Documents/Project Website/ChatSphere - Real-Time Messaging & Communication Platform/frontend/test",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 45000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\test",
+        "snapshotDir": "C:\\Users\\Dimas\\Documents\\Project Website\\ChatSphere - Real-Time Messaging & Communication Platform\\frontend\\test",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 45000,
+        "use": {
+          "baseURL": "http://localhost:5183",
+          "browserName": "chromium",
+          "channel": "msedge",
+          "headless": true,
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "bulk-data.spec.js",
+      "file": "bulk-data.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "bulk API: all rooms, files, history pagination, contacts, search, notifications and access",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12187,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T09:01:39.348Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "bulk-api-summary",
+                      "contentType": "application/json",
+                      "body": "ewogICJ1c2VyIjogImFyZ2EubWFoZW5kcmFAbnVzYWxva2EuZXhhbXBsZSIsCiAgInJvb21Db3VudCI6IDEyOSwKICAicm9vbUxvYWRNcyI6IDExMzcsCiAgImhpc3RvcnlNZXNzYWdlcyI6IDYxLAogICJkb3dubG9hZGVkRmlsZXMiOiAxOTIsCiAgImNvbnRhY3RzIjogOTQKfQ=="
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-919a1bceae574bcadaff",
+          "file": "bulk-data.spec.js",
+          "line": 25,
+          "column": 1
+        },
+        {
+          "title": "populated desktop: filters, chat, attachments, search, contacts, settings, sessions and notifications",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 9112,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T09:01:51.907Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-54068ce6d839979b1b52",
+          "file": "bulk-data.spec.js",
+          "line": 118,
+          "column": 1
+        },
+        {
+          "title": "public forms: login, registration, SMTP recovery and password reset work with a seeded account",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5703,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-22T09:02:01.039Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "fdb6cb083e292e80fbfe-5bf0bc83a37b214822ef",
+          "file": "bulk-data.spec.js",
+          "line": 261,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-22T09:01:38.621Z",
+    "duration": 28642.282,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

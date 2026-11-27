@@ -1,0 +1,23 @@
+{
+  "batch": "operational-20261122-v1",
+  "database": "chatsphere",
+  "completedAt": "2026-11-22T08:48:11.639Z",
+  "counts": {
+    "attachments": 192,
+    "auditlogs": 992,
+    "blocks": 36,
+    "conversations": 512,
+    "friendships": 1594,
+    "messages": 41233,
+    "notifications": 5366,
+    "reports": 240,
+    "resets": 0,
+    "sessions": 0,
+    "users": 360
+  },
+  "preservedOriginalDocuments": 340,
+  "primaryEmail": "arga.mahendra@nusaloka.example",
+  "moderatorEmail": "yasmin.puspitasari@nusaloka.example",
+  "reusedExistingAccount": "dimas@chatsphere.local",
+  "files": 192
+}

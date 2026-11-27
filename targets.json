@@ -1,0 +1,276 @@
+{
+  "baseUrl": "http://localhost:5183",
+  "format": "1",
+  "outDir": "screenshots",
+  "targets": [
+    {
+      "module": "01-Public",
+      "name": "Halaman Landing & Layar Login",
+      "route": "/",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": ".auth-layout"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Registrasi Akun",
+      "route": "/",
+      "role": "Public",
+      "clickSelector": "button:has-text('Daftar sekarang')",
+      "isOverlay": true,
+      "waitForSelector": "input[name=\"username\"]"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Lupa Kata Sandi",
+      "route": "/",
+      "role": "Public",
+      "clickSelector": "button:has-text('Lupa kata sandi?')",
+      "isOverlay": true,
+      "waitForSelector": "button:has-text('Kirim tautan pemulihan')"
+    },
+    {
+      "module": "01-Public",
+      "name": "Layar Pemulihan Kata Sandi",
+      "route": "/?reset=demo_token",
+      "role": "Public",
+      "isOverlay": true,
+      "waitForSelector": "button:has-text('Simpan kata sandi')"
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu: Ruang Percakapan Aktif (Ruang Kreatif)",
+      "route": "/",
+      "role": "User",
+      "clickSelector": ".conversation-item",
+      "waitForSelector": ".chat-panel",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Aksi: Modal Detail Percakapan & Anggota",
+      "route": "/",
+      "role": "User",
+      "tabSelector": ".conversation-item",
+      "clickSelector": "button[aria-label=\"Detail percakapan\"]",
+      "isOverlay": true,
+      "waitForSelector": ".chat-panel",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Aksi: Modal Mulai Percakapan Baru",
+      "route": "/",
+      "role": "User",
+      "clickSelector": "button[aria-label=\"Percakapan baru\"]",
+      "isOverlay": true,
+      "waitForSelector": ".modal",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Aksi: Modal Notifikasi Pengguna",
+      "route": "/",
+      "role": "User",
+      "clickSelector": "button[aria-label=\"Notifikasi\"]",
+      "isOverlay": true,
+      "waitForSelector": ".modal",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu: Teman & Koneksi (Semua Teman)",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Teman\"]",
+      "waitForSelector": ".page-panel",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu Teman: Tab Permintaan Masuk",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Teman\"]",
+      "clickSelector": "button:has-text('Permintaan masuk')",
+      "waitForSelector": ".page-panel",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu Teman: Tab Terkirim",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Teman\"]",
+      "clickSelector": "button:has-text('Terkirim')",
+      "waitForSelector": ".page-panel",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu: Pengaturan Akun (Profil Saya)",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Pengaturan\"]",
+      "waitForSelector": ".settings-layout",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu Pengaturan: Tab Privasi & Blokir",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Pengaturan\"]",
+      "clickSelector": "button:has-text('Privasi & blokir')",
+      "waitForSelector": ".settings-layout",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu Pengaturan: Tab Notifikasi",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Pengaturan\"]",
+      "clickSelector": "button:has-text('Notifikasi')",
+      "waitForSelector": ".settings-layout",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "02-User-Portal",
+      "name": "Menu Pengaturan: Tab Perangkat & Sesi",
+      "route": "/",
+      "role": "User",
+      "tabSelector": "button[aria-label=\"Pengaturan\"]",
+      "clickSelector": "button:has-text('Perangkat & sesi')",
+      "waitForSelector": ".settings-layout",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "YVqE-EpIOEpA1aDJ8acp2euar-G0uN_wQCezFlfCQFI",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Tab 1: Manajemen Laporan Pengguna",
+      "route": "/",
+      "role": "Admin",
+      "tabSelector": "button[aria-label=\"Moderasi\"]",
+      "waitForSelector": ".moderation-layout",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "XXg4MvSnntZGvY2vMZ0T96MlRbWIY_XWGUzcHxXi4EM",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Aksi Tab 1: Detail Laporan & Tindakan Moderasi",
+      "route": "/",
+      "role": "Admin",
+      "tabSelector": "button[aria-label=\"Moderasi\"]",
+      "clickSelector": ".report-item",
+      "waitForSelector": ".moderation-layout",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "XXg4MvSnntZGvY2vMZ0T96MlRbWIY_XWGUzcHxXi4EM",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    },
+    {
+      "module": "03-Admin-Panel",
+      "name": "Tab 2: Audit Moderasi",
+      "route": "/",
+      "role": "Admin",
+      "tabSelector": "button[aria-label=\"Moderasi\"]",
+      "clickSelector": "button:has-text('Audit moderasi')",
+      "waitForSelector": ".page-panel",
+      "cookies": [
+        {
+          "name": "cs_session",
+          "value": "XXg4MvSnntZGvY2vMZ0T96MlRbWIY_XWGUzcHxXi4EM",
+          "domain": "localhost",
+          "path": "/"
+        }
+      ]
+    }
+  ]
+}

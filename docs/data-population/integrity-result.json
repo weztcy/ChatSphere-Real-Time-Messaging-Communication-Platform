@@ -1,0 +1,35 @@
+{
+  "batch": "operational-20261122-v1",
+  "database": "chatsphere",
+  "checkedAt": "2026-11-22T09:04:25.932Z",
+  "originalDocuments": 340,
+  "checks": 2980,
+  "passed": 2980,
+  "failures": [],
+  "importedCounts": {
+    "attachments": 192,
+    "auditlogs": 992,
+    "blocks": 36,
+    "conversations": 512,
+    "friendships": 1594,
+    "messages": 41233,
+    "notifications": 5366,
+    "reports": 240,
+    "resets": 0,
+    "sessions": 0,
+    "users": 360
+  },
+  "totals": {
+    "Attachment": 200,
+    "AuditLog": 1179,
+    "Block": 36,
+    "Conversation": 540,
+    "Friendship": 1604,
+    "Message": 41286,
+    "Notification": 5424,
+    "Report": 244,
+    "Reset": 0,
+    "Session": 85,
+    "User": 422
+  }
+}
